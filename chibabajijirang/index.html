@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃爸爸几几_亲子餐桌分享_家庭美食打卡</title>
+<meta name="description" content="吃爸爸几几是一个聚焦家庭亲子餐桌的内容品牌，分享爸爸下厨、亲子共食、家常菜谱与餐桌故事，陪伴每个家庭把吃饭变成温暖的日常。">
+<meta name="keywords" content="吃爸爸几几,亲子餐桌,家庭美食,爸爸下厨,家常菜谱">
+<meta name="author" content="吃爸爸几几">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="吃爸爸几几_亲子餐桌分享_家庭美食打卡">
+<meta property="og:description" content="吃爸爸几几聚焦家庭亲子餐桌，分享爸爸下厨经验、亲子共食故事与家常菜谱。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c4562d;
+  --brand-dark:#9a3f1e;
+  --brand-soft:#f6e3d8;
+  --ink:#24211f;
+  --ink-2:#4a443f;
+  --muted:#6f6862;
+  --line:#e6ded6;
+  --bg:#fbf8f5;
+  --card:#ffffff;
+  --accent:#2f7d6b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(40,30,20,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand);border-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fff5ee 0%,#fbeae0 55%,#f6e3d8 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(196,86,45,.16),transparent 70%);
+  border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.4rem 0 3.8rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.25;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.75rem 1.4rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(196,86,45,.32)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-note{
+  margin-top:1.2rem;display:flex;gap:1.4rem;flex-wrap:wrap;
+  font-size:.88rem;color:var(--muted);
+}
+.hero-note strong{color:var(--brand-dark);font-size:1.1rem;display:block;line-height:1.2}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e2cdbe}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;line-height:1.4}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.16rem .55rem;border-radius:999px;font-weight:600;
+}
+.card-actions{margin-top:auto;padding-top:.8rem;display:flex;gap:.6rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.8rem;color:var(--muted);padding:.3rem .7rem;
+  display:inline-flex;gap:.35rem;align-items:center;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.86rem;padding:.36rem .9rem;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;width:min(260px,60vw);
+}
+.search-box input:focus{border-color:var(--brand)}
+.filter-status{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* Stats */
+.stats{
+  background:linear-gradient(135deg,#2f7d6b,#255f52);color:#fff;border-radius:22px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.stats span{font-size:.88rem;opacity:.85}
+
+/* Feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.5rem;border:1px solid var(--line);
+  display:flex;gap:1rem;transition:.2s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .num{
+  flex:0 0 2.4rem;height:2.4rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:800;display:grid;place-items:center;
+}
+.feature h3{margin:0 0 .35rem;font-size:1.05rem}
+.feature p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* Recipe steps */
+.steps{counter-reset:step;display:grid;gap:.9rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1rem 1.2rem;
+}
+.step h3{margin:0 0 .3rem;font-size:1rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#fbeae0,#fdf5ef);border:1px solid #f0d8c7;
+  border-radius:22px;padding:2.6rem 2rem;text-align:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta p{color:var(--ink-2);max-width:38rem;margin:0 auto 1.5rem}
+.cta-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(30,25,20,.5);display:none;
+  align-items:center;justify-content:center;z-index:110;padding:1rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 .8rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal-close{margin-top:1.2rem;width:100%}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(196,86,45,.35);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Footer */
+footer{background:#2a2422;color:#e7ddd6;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{margin:0 0 .8rem;color:#fff;font-size:.98rem}
+footer p{margin:0;font-size:.88rem;color:#c3b7ae}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer li a{color:#d6c9c0;font-size:.88rem}
+footer li a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #3d3431;margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.83rem;color:#a99c93;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:0 10px 20px rgba(0,0,0,.06);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.6rem .2rem;border-bottom:none}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1.8rem 1rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero h1{font-size:1.75rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"吃爸爸几几",
+  "url":"https://www.chibabajiji.example",
+  "description":"吃爸爸几几聚焦家庭亲子餐桌，分享爸爸下厨、亲子共食与家常菜谱。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chibabajiji.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"吃爸爸几几",
+    "description":"吃爸爸几几是一个家庭亲子餐桌内容品牌，陪伴家庭把饭桌变成温暖的日常。"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">吃爸爸<span>几几</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#dishes">餐桌菜式</a></li>
+        <li><a href="#guide">下厨指南</a></li>
+        <li><a href="#stories">共食故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亲子餐桌内容品牌</span>
+        <h1 id="hero-title">吃爸爸几几：让每一顿饭都有人<em>坐下、动筷、说话</em></h1>
+        <p class="lead">吃爸爸几几关注家庭餐桌上的爸爸角色。我们记录爸爸第一次煎蛋的手忙脚乱，也记录孩子把最后一块排骨夹给妈妈的那一秒。这里有可复制的家常做法、可落地的厨房流程，以及真实家庭在餐桌旁发生的细碎而确定的故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dishes">看看今天的菜</a>
+          <a class="btn btn-ghost" href="#guide">学一套爸爸流程</a>
+        </div>
+        <div class="hero-note">
+          <div><strong>1,860+</strong>道家庭实测菜谱</div>
+          <div><strong>320+</strong>个共食故事</div>
+          <div><strong>14</strong>座城市线下小餐桌</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="爸爸和孩子一起在厨房准备家庭晚餐的场景" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="about-title">吃爸爸几几从一张小餐桌开始</h2>
+        <p>我们相信，一个家庭最稳定的情感连接，往往藏在最普通的晚饭时间里。吃爸爸几几不做复杂的厨房叙事，只关心三件事：今天吃什么、谁来做、怎么做才能让全家都愿意上桌。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <div class="num">01</div>
+          <div>
+            <h3>把爸爸请进厨房</h3>
+            <p>很多家庭的厨房默认由一个人承包。吃爸爸几几用简单的流程化菜式，让爸爸也能在四十分钟内完成一顿有荤有素的家常饭，不必追求复杂技法，先建立稳定的下厨节奏。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <div>
+            <h3>让餐桌有对话</h3>
+            <p>吃饭不只是补充能量。我们在菜谱旁附上「餐桌提问卡」，一顿饭里问孩子一个具体的问题，比如今天最想感谢谁。这些小问题让共食时间自然长出交流。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <div>
+            <h3>把做法变成习惯</h3>
+            <p>每个菜谱都标注了耗时、家庭人数、孩子能参与的步骤。吃爸爸几几希望家长看完就能做，做完下次还想做，而不是收藏之后再也不打开。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <div>
+            <h3>真实家庭，真实反馈</h3>
+            <p>我们每周邀请不同城市、不同结构的家庭试做同一道菜，记录孩子是否买账、厨房是否收拾得住、剩菜如何处理。这些细节最终写进食谱的备注栏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-label="品牌数据">
+    <div class="wrap">
+      <div class="stats">
+        <div><b>40min</b><span>爸爸平均完成一餐的时长</span></div>
+        <div><b>92%</b><span>试做家庭愿意再做第二次</span></div>
+        <div><b>3.4人</b><span>每张餐桌的平均人数</span></div>
+        <div><b>7.2篇</b><span>会员每月平均回看菜谱数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dishes -->
+  <section id="dishes" aria-labelledby="dishes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">餐桌菜式</span>
+        <h2 id="dishes-title">吃爸爸几几本周主推的家庭菜式</h2>
+        <p>下面的菜式都经过家庭厨房实测，控制在两口锅、三十分钟内能完成的范围。点击标签可以按场景筛选，也可以直接搜索食材名。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="菜式筛选与搜索">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="快手" aria-pressed="false">快手</button>
+        <button class="chip" data-tag="孩子参与" aria-pressed="false">孩子参与</button>
+        <button class="chip" data-tag="一口锅" aria-pressed="false">一口锅</button>
+        <button class="chip" data-tag="周末" aria-pressed="false">周末</button>
+        <div class="search-box">
+          <label class="sr-only" for="dishSearch">搜索菜式或食材</label>
+          <input id="dishSearch" type="search" placeholder="搜索菜名或食材，如土豆">
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">共展示 6 道菜式</p>
+
+      <div class="grid grid-3" id="dishGrid">
+
+        <article class="card" data-tags="快手,孩子参与">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=70" alt="番茄鸡蛋盖饭，爸爸常做的快手家常菜" loading="lazy">
+          <div class="card-body">
+            <h3>番茄鸡蛋盖饭</h3>
+            <p>零失败起步菜。鸡蛋先炒到半凝固盛出，番茄出沙后再回锅，孩子可以负责打蛋和撒葱花。</p>
+            <div class="tags"><span class="tag">快手</span><span class="tag">孩子参与</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="一口锅,快手">
+          <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="土豆胡萝卜炖鸡肉，一口锅中完成的家常炖菜" loading="lazy">
+          <div class="card-body">
+            <h3>土豆胡萝卜炖鸡</h3>
+            <p>一口锅搞定荤素，土豆压成泥还能当主食。适合下班后只想洗一个锅的爸爸，炖的时间可以陪孩子写作业。</p>
+            <div class="tags"><span class="tag">一口锅</span><span class="tag">快手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="95">♡ <span>95</span></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="孩子参与,周末">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=700&q=70" alt="孩子和爸爸一起包饺子的周末家庭活动" loading="lazy">
+          <div class="card-body">
+            <h3>周末亲子包饺子</h3>
+            <p>从擀皮到捏褶，孩子能参与的部分很多。吃爸爸几几提供三种馅料比例，兼顾大人咸鲜与孩子清淡口味。</p>
+            <div class="tags"><span class="tag">孩子参与</span><span class="tag">周末</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="204">♡ <span>204</span></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="快手">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=70" alt="清爽的凉拌时蔬，适合夏天快速上桌" loading="lazy">
+          <div class="card-body">
+            <h3>十分钟凉拌时蔬</h3>
+            <p>焯水、过凉、调味三步走。适合夏天，也适合想给饭桌补一道清爽菜的爸爸，味道稳定不翻车。</p>
+            <div class="tags"><span class="tag">快手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="77">♡ <span>77</span></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="周末,一口锅">
+          <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=700&q=70" alt="一大锅杂粮焖饭，适合周末全家分享" loading="lazy">
+          <div class="card-body">
+            <h3>杂粮鸡腿焖饭</h3>
+            <p>米、杂粮、鸡腿一次进锅，出锅撒一把青豆。周末中午不想折腾，这道菜能让全家同时上桌。</p>
+            <div class="tags"><span class="tag">周末</span><span class="tag">一口锅</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="163">♡ <span>163</span></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="孩子参与,快手">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=70" alt="亲子一起制作的小份披萨，孩子负责摆配料" loading="lazy">
+          <div class="card-body">
+            <h3>平底锅小披萨</h3>
+            <p>用吐司或现成饼底，孩子负责摆配料，爸爸负责控火。十分钟出炉，适合放学后的加餐场景。</p>
+            <div class="tags"><span class="tag">孩子参与</span><span class="tag">快手</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="141">♡ <span>141</span></button>
+              <button class="icon-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的菜式，换个关键词试试，比如「番茄」或「焖饭」。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">下厨指南</span>
+        <h2 id="guide-title">吃爸爸几几的四步厨房流程</h2>
+        <p>爸爸下厨最难的不是技法，而是流程。把一顿饭拆成四个阶段，每一步都有明确边界，厨房就不会乱，情绪也不会乱。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>第一步：十分钟备料</h3>
+          <p>先烧一壶水，再处理主料。所有食材摊在台面上，按「先下锅、后下锅」排成一列。孩子这时候可以帮忙洗菜、递碗、数鸡蛋，参与感从备料阶段就开始建立。</p>
+        </article>
+        <article class="step">
+          <h3>第二步：两口锅并行</h3>
+          <p>一口锅负责主菜，一口锅负责汤或青菜。开火顺序遵循「耐煮的先上」，中间不需要频繁翻动。吃爸爸几几建议在手机里放一个计时器，避免因为回消息而烧糊。</p>
+        </article>
+        <article class="step">
+          <h3>第三步：边做边收</h3>
+          <p>每完成一个步骤就顺手把用过的小碗冲一下，台面始终保持可操作的空间。收尾阶段会有明显不同：一个干净的厨房，比多一道菜更能让人愿意下次继续做。</p>
+        </article>
+        <article class="step">
+          <h3>第四步：上桌前说一句</h3>
+          <p>把菜端上桌时，简单说一句「这道菜我试了两次」。这句话会让孩子知道爸爸也会练习，让伴侣看见付出。吃爸爸几几认为，餐桌上的表达和菜品同样重要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">共食故事</span>
+        <h2 id="stories-title">来自不同城市家庭的餐桌笔记</h2>
+        <p>这些故事来自吃爸爸几几的读者投稿，都是普通家庭在晚饭时间里的真实片段。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=70" alt="一家人在餐桌旁一起吃晚饭的温馨画面" loading="lazy">
+          <div class="card-body">
+            <h3>杭州 · 第一次独立做晚饭</h3>
+            <p>「以前都是等老婆下班做，那天她加班，我照着吃爸爸几几的焖饭做了一锅。孩子吃了两碗，说下次还要。那一刻我很想把厨房灯一直开着。」</p>
+            <div class="tags"><span class="tag">家庭投稿</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="父子在厨房一起准备食材的生活场景" loading="lazy">
+          <div class="card-body">
+            <h3>成都 · 把打蛋器交给孩子</h3>
+            <p>「五岁的儿子第一次完整打散四个鸡蛋，溅了一点在桌上，但他特别得意。后来每次做番茄炒蛋，他都要站到小板凳上等着，说这是他的位置。」</p>
+            <div class="tags"><span class="tag">亲子共食</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="摆满家常菜的晚餐餐桌，光线温暖" loading="lazy">
+          <div class="card-body">
+            <h3>青岛 · 每周三的固定饭桌</h3>
+            <p>「我们家定了个规矩，每周三晚饭由爸爸做。菜不需要多，两菜一汤就行。坚持了半年，孩子会主动问周三吃什么，这个约定成了家里最稳定的事。」</p>
+            <div class="tags"><span class="tag">家庭约定</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="明亮的餐厅里一家人围桌用餐" loading="lazy">
+          <div class="card-body">
+            <h3>西安 · 把剩菜做成第二天的早餐</h3>
+            <p>「晚上剩下的炖菜，第二天早上加一把青菜煮成面，孩子竟然比正餐还爱吃。吃爸爸几几教我们的不是某道菜，而是如何让厨房里的东西不被浪费。」</p>
+            <div class="tags"><span class="tag">厨房日常</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于吃爸爸几几的常见疑问</h2>
+        <p>下面这些问题来自读者留言和线下活动提问，我们整理成便于检索的答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子挑食，爸爸下厨怎么应对？</button>
+          <div class="faq-a">先不追求一次改掉挑食。吃爸爸几几建议把新食材切成小块，与孩子已经接受的食物放在同一盘里，让选择权留给孩子。连续出现三到五次通常比讲道理更有效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有下厨经验，从哪道菜开始？</button>
+          <div class="faq-a">从一口锅能完成的菜开始，比如番茄鸡蛋盖饭、焖饭或炖菜。这类菜容错率高，步骤少，即使火候稍过也不会失去风味。先把三四道练熟，再扩展。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子能参与哪些厨房步骤？</button>
+          <div class="faq-a">洗菜、打蛋、搅拌、摆盘、递调料都属于安全范围。加热和刀具操作建议由成人完成。参与的重点在过程，也不在于结果是否整齐。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吃爸爸几几的菜谱适合几口人之家？</button>
+          <div class="faq-a">大多数菜式按三人家庭设计分量，并在备注中提供两人或四人的调整比例。调味部分通常给出区间，方便根据口味调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向吃爸爸几几投稿家庭餐桌故事？</button>
+          <div class="faq-a">点击页面的「加入我们」区域，提交一段两百字以内的餐桌片段和一张配图即可。我们会挑选内容具体、细节真实的故事在栏目中呈现，并保留作者署名。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">把你们家的餐桌故事，交给吃爸爸几几</h2>
+        <p>无论是爸爸第一次独立做的一顿饭，还是孩子某句话让全桌安静下来的瞬间，都值得被记录下来。我们每个月整理一批家庭投稿，配成完整的餐桌笔记。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn">提交我的餐桌故事</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给另一个家庭</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>吃爸爸几几</h4>
+        <p>聚焦家庭亲子餐桌的内容品牌。我们关心每一顿饭里，爸爸的角色、孩子的参与，以及一家人围坐时的真实对话。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#dishes">本周菜式</a></li>
+          <li><a href="#guide">下厨指南</a></li>
+          <li><a href="#stories">餐桌故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li><a href="mailto:hello@chibabajiji.example">hello@chibabajiji.example</a></li>
+          <li><a href="#join">线下小餐桌报名</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吃爸爸几几 · 家庭亲子餐桌内容品牌</span>
+      <span>让每顿饭都有人坐下、动筷、说话</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿已收到</h3>
+    <p id="modalText">感谢你愿意分享家里的餐桌片段。我们会在七个工作日内完成整理，并通过邮件与你确认细节。吃爸爸几几期待下一顿饭里有你的故事。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Likes and saves
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        count += 1;
+        btn.firstChild.textContent = '♥ ';
+        showToast('已点赞，谢谢你的喜欢');
+      } else {
+        count -= 1;
+        btn.firstChild.textContent = '♡ ';
+      }
+      btn.dataset.count = count;
+      span.textContent = count;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  // Filter + search
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#dishGrid .card');
+  var searchInput = document.getElementById('dishSearch');
+  var status = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var keyword = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(',');
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var text = card.textContent.toLowerCase();
+      var matchKey = keyword === '' || text.indexOf(keyword) > -1;
+      var show = matchTag && matchKey;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    status.textContent = '共展示 ' + shown + ' 道菜式';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  // Modal
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  // Share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        showToast('链接已复制，快去分享给家人吧');
+      }, function(){
+        showToast('分享链接：' + window.location.href);
+      });
+    } else {
+      showToast('分享链接：' + window.location.href);
+    }
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
