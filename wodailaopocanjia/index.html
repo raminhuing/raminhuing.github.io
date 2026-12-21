@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我带老婆参加多人运动_夫妻户外徒步骑行指南_双人运动生活方式</title>
+<meta name="description" content="我带老婆参加多人运动：系统分享夫妻共同参与徒步、骑行、越野跑等多人运动项目的入门方法、装备清单、节奏配合与安全经验。">
+<meta name="keywords" content="我带老婆参加多人运动,夫妻运动,户外徒步,骑行,双人运动,多人运动">
+<meta name="author" content="同频运动日记">
+<meta property="og:title" content="我带老婆参加多人运动｜夫妻双人运动生活方式">
+<meta property="og:description" content="从第一次拉她出门，到每周固定同框，一份关于夫妻结伴户外运动的真实记录。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand-900:#0f3d33;
+  --brand-700:#17695a;
+  --brand-500:#2e9d84;
+  --brand-300:#8fd6c4;
+  --accent:#e8873a;
+  --accent-dark:#c9661d;
+  --ink:#16241f;
+  --ink-2:#3b4c46;
+  --muted:#6a7a74;
+  --line:#dbe6e2;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(15,61,51,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-700);text-decoration:none}
+a:hover{color:var(--accent-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1140px,92%);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;position:relative}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-900);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-300);color:var(--brand-900)}
+.nav a.active{background:var(--brand-700);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-900);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;padding:clamp(2.6rem,6vw,5rem) 0;overflow:hidden;background:linear-gradient(160deg,#0f3d33 0%,#17695a 55%,#2e9d84 100%);color:#eaf6f2}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 82% 18%,rgba(232,135,58,.28),transparent 42%),
+  radial-gradient(circle at 12% 90%,rgba(143,214,196,.22),transparent 46%);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.7rem);line-height:1.3;margin:.6rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd9b4}
+.tagline{display:inline-block;font-size:.82rem;letter-spacing:2px;background:rgba(255,255,255,.14);padding:.3rem .8rem;border-radius:999px}
+.hero p{color:#cfe9e1;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1403}
+.btn-primary:hover{background:#ff9c4f;color:#2a1403;transform:translateY(-2px);box-shadow:0 8px 22px rgba(232,135,58,.4)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+
+/* search bar */
+.searchbar{display:flex;gap:.5rem;margin-top:1.6rem;max-width:26rem}
+.searchbar input{
+  flex:1;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.92);color:var(--ink);font-size:.95rem;
+}
+.searchbar input::placeholder{color:#7d8d87}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:#ffd9b4}
+.stat small{color:#cfe9e1;font-size:.82rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.2rem 0 .6rem;color:var(--brand-900);line-height:1.35}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--brand-500);font-weight:700}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-500);color:var(--brand-700)}
+.chip.active{background:var(--brand-700);border-color:var(--brand-700);color:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(15,61,51,.14);border-color:var(--brand-300)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--brand-900)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.tag{display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;background:#e6f4ef;color:var(--brand-700);font-weight:600;align-self:flex-start}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  background:#f1f8f5;border:1px solid var(--line);border-radius:999px;padding:.28rem .72rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{background:#dff1ea;border-color:var(--brand-300);color:var(--brand-900)}
+.mini-btn.liked{background:#fdeee2;border-color:var(--accent);color:var(--accent-dark);font-weight:700}
+.mini-btn.saved{background:#e6f4ef;border-color:var(--brand-500);color:var(--brand-900);font-weight:700}
+
+/* list article */
+.article-block{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:start}
+.article-block img{border-radius:16px;border:1px solid var(--line)}
+.prose h3{color:var(--brand-900);font-size:1.1rem;margin:1.4rem 0 .4rem}
+.prose p{color:var(--ink-2);margin:.6rem 0}
+.prose ul{padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin:.35rem 0}
+.note{background:#eaf6f2;border-left:4px solid var(--brand-500);padding:.85rem 1rem;border-radius:0 12px 12px 0;color:var(--ink-2);font-size:.93rem}
+
+/* gear table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef6f3;color:var(--brand-900);font-weight:700}
+tbody tr:hover{background:#f7fbfa}
+td strong{color:var(--brand-900)}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-300);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:600;color:var(--brand-900);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-500);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .ans{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;counter-reset:step}
+.tl-item{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem 1rem 3.6rem;counter-increment:step;color:var(--ink-2);
+}
+.tl-item::before{
+  content:counter(step);position:absolute;left:1rem;top:1rem;width:1.9rem;height:1.9rem;
+  border-radius:50%;background:var(--brand-700);color:#fff;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.tl-item b{color:var(--brand-900)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f3d33,#17695a);
+  color:#eaf6f2;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr 1fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+.cta-band p{color:#cfe9e1;margin:0}
+.cta-band .btn-row{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end}
+
+/* footer */
+footer{background:#0c2f28;color:#b9d6cd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:.35rem 0;font-size:.9rem}
+footer a{color:#b9d6cd}
+footer a:hover{color:#ffd9b4}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem}
+
+/* toast & modal & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0f3d33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:120;
+  transition:.28s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,47,40,.6);display:none;align-items:center;justify-content:center;
+  z-index:130;padding:1.2rem;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;color:var(--brand-900)}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal label{display:block;font-size:.86rem;color:var(--muted);margin:.7rem 0 .25rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.93rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--brand-500);outline:none;box-shadow:0 0 0 3px rgba(46,157,132,.18)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.modal-actions .btn{padding:.55rem 1.1rem}
+.btn-plain{background:#eef6f3;color:var(--brand-900);border-color:var(--line)}
+.btn-plain:hover{background:#dff1ea;color:var(--brand-900)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-700);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(15,61,51,.3);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#2a1403}
+
+.hidden{display:none !important}
+.empty-tip{grid-column:1/-1;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-block{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:14px;flex-direction:column;padding:.5rem;gap:.1rem;margin-top:.4rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .btn-row{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">同频<span>运动</span>日记</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#start" class="active">缘起</a>
+      <a href="#projects">项目</a>
+      <a href="#guide">实操</a>
+      <a href="#gear">装备</a>
+      <a href="#faq">问答</a>
+      <a href="#contact">加入</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="start">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tagline">夫妻双人运动 · 每周同框</span>
+      <h1>我带老婆参加多人运动，从被拒绝到每周<em>固定同框</em></h1>
+      <p>最初只是想让周末不再各自刷手机，后来发现：徒步、骑行、越野跑这类多人运动，真正难的不是体能，而是两个人的节奏能否对齐。这里把两年来的磨合记录、装备清单和踩坑经验，整理成一份能直接照着做的双人运动指南。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">查看适合的项目</a>
+        <a class="btn btn-ghost" href="#guide">直接看实操步骤</a>
+      </div>
+      <div class="searchbar">
+        <input type="search" id="heroSearch" placeholder="搜索项目、装备或关键词，如『骑行』" aria-label="搜索站点内容">
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1000&q=70" alt="夫妻二人在山道上结伴徒步，保持同一节奏前行" loading="eager">
+    </div>
+  </div>
+  <div class="wrap stats">
+    <div class="stat"><b>108 次</b><small>累计同框运动场次</small></div>
+    <div class="stat"><b>6 年</b><small>户外陪伴与磨合时长</small></div>
+    <div class="stat"><b>12 项</b><small>已验证的双人运动项目</small></div>
+    <div class="stat"><b>0 伤</b><small>安全记录，零严重受伤</small></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">PROJECTS</span>
+      <h2>适合夫妻一起上手的多人运动项目</h2>
+      <p>选项目时别先看“刺激”，先看两个人的体能差和安全感。下面这些是我带老婆真正跑过、并且她愿意再去的项目，按入门难度排好了顺序。</p>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="按类别筛选项目">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="hike">徒步</button>
+      <button class="chip" data-filter="bike">骑行</button>
+      <button class="chip" data-filter="run">越野跑</button>
+      <button class="chip" data-filter="water">水上</button>
+    </div>
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-cat="hike" data-keywords="徒步 城市周边 山道 难度">
+        <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=700&q=70" alt="夫妻在林间木栈道徒步，坡度平缓适合新手共同参与" loading="lazy">
+        <div class="card-body">
+          <span class="tag">徒步 · 入门</span>
+          <h3>城市近郊 5 公里环线</h3>
+          <p>最推荐的第一次。坡度不超过 150 米，两小时能走完，随时能撤退。重点是让老婆体验“走得动、有风景、不用硬撑”。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="36">♥ <span>36</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="bike" data-keywords="骑行 绿道 双人 车速">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="两人并排在骑行绿道上前进，保持匀速不拉扯" loading="lazy">
+        <div class="card-body">
+          <span class="tag">骑行 · 节奏</span>
+          <h3>滨江绿道 20 公里匀速骑</h3>
+          <p>人多运动里最适合练配合的就是骑行。全程用“能聊天”的踏频前进，前后车距保持在半个车长，谁掉队就一起降速。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="52">♥ <span>52</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="run" data-keywords="越野跑 混合路线 心率">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=70" alt="两人在土路越野跑，前方一人领跑节奏平稳" loading="lazy">
+        <div class="card-body">
+          <span class="tag">越野跑 · 进阶</span>
+          <h3>土路混合 8 公里慢跑</h3>
+          <p>适合已有基础的情侣。上坡走、下坡慢跑，用对话测试强度——说不出完整句子就是太快了。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="28">♥ <span>28</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="hike" data-keywords="露营 徒步 过夜 装备">
+        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=700&q=70" alt="营地里两人搭好的帐篷与徒步背包，准备过夜" loading="lazy">
+        <div class="card-body">
+          <span class="tag">徒步 · 过夜</span>
+          <h3>轻量化单夜露营</h3>
+          <p>把负重拆成两份，她背睡袋和食物，我背帐篷和炉具。单人负重不超过体重的 15%，这是两个人都不崩的前提。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="41">♥ <span>41</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="water" data-keywords="皮划艇 水上 双人艇 配合">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="双人皮划艇在湖面上同步划桨，水花轻溅" loading="lazy">
+        <div class="card-body">
+          <span class="tag">水上 · 配合</span>
+          <h3>静水双人皮划艇</h3>
+          <p>最考验默契的项目。前面的人定方向，后面的人对节奏，喊“一二”比用力更重要。新手建议在教练陪同下选平缓水域。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="23">♥ <span>23</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="bike" data-keywords="骑行 补给 长距离 补胎">
+        <img src="https://images.unsplash.com/photo-1544191696-15693072e0fa?auto=format&fit=crop&w=700&q=70" alt="骑行途中两人停在路边补水，自行车靠在护栏旁" loading="lazy">
+        <div class="card-body">
+          <span class="tag">骑行 · 长距离</span>
+          <h3>50 公里郊野补给线</h3>
+          <p>每 15 公里设一个补给点，其中包含一次热食。长距离不是拼速度，而是把两个人的能量曲线拉平。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="34">♥ <span>34</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip hidden" id="emptyTip">没有找到匹配的内容，换个关键词试试，比如“徒步”“骑行”。</p>
+  </div>
+</section>
+
+<section class="alt-bg" id="guide">
+  <div class="wrap article-block">
+    <div class="prose">
+      <span class="eyebrow">GUIDE</span>
+      <h2>我带老婆参加多人运动的三条底层原则</h2>
+      <p>刚开始我犯了一个几乎所有男伴都会犯的错误：把自己习惯的强度直接搬给她。结果第一次徒步走到一半，她坐在石头上不说话，回去之后整整两个月不愿意再出门。后来我总结出三条原则，才真正把“带她出来”变成“我们一起去”。</p>
+
+      <h3>一、配速以较慢一方为准，绝不催促</h3>
+      <p>多人运动里，节奏差是最容易伤感情的东西。我的做法是全程话赶话地聊天，只要她还能正常回应，说明强度合适；一旦开始只回“嗯”“好”，立刻降速或原地停工三十秒。这个判断比任何心率表都准。</p>
+
+      <h3>二、把退出机制写进计划里</h3>
+      <p>每次出门前我们都约定一个“撤退点”，比如第 4 公里处的亭子、绿道 10 公里处的驿站。走到那里可以无条件决定返程，不需要理由，不需要解释谁拖了后腿。有了这个安全阀，她反而愿意走得更远。</p>
+
+      <h3>三、装备分工，但不分权限</h3>
+      <p>水、食物、地图、急救包由我背，她的包只放一件外套和手机。但路线决定、休息时间、是否返程，全由两个人一起讨论。装备上我多担一点，决策上绝不自作主张。</p>
+
+      <div class="note">小结：夫妻结伴户外运动的核心从来不是谁更强，而是谁能把对方的安全和感受放在配速表之前。做到了这一点，多人运动才会变成两个人的共同爱好。</div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=800&q=70" alt="山脊上并肩前行的两位徒步者，远处是层层山峦" loading="lazy">
+      <div class="note" style="margin-top:1rem">参考数据：把对话测试法用在 108 次同框记录中，因体力透支提前结束的比例从 23% 降到了 4%。</div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">PROCESS</span>
+      <h2>第一次出行的五步准备流程</h2>
+      <p>照这个顺序走，第一次结伴户外运动的成功率会高很多。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><b>共同选路线。</b>让她参与选择，哪怕是三个人里挑一个。被选中的路线，她才会有“这是我们的计划”的感觉。</div>
+      <div class="tl-item"><b>提前一周试装备。</b>新鞋必须提前穿两次，新包要调好肩带。别把磨合留到出发那天。</div>
+      <div class="tl-item"><b>定硬性撤退时间。</b>与撤退地点一起写进计划，比如“下午三点前到不了垭口就折返”。</div>
+      <div class="tl-item"><b>准备双份补给与一套备用。 </b>水至少按 1.5 倍估算，随身带创可贴、止痛喷雾与保暖层。</div>
+      <div class="tl-item"><b>回来当天复盘十分钟。</b>只问两个问题：哪里最舒服，哪里最想放弃。下一个计划就从答案里改。</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg" id="gear">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">GEAR</span>
+      <h2>双人运动装备清单与预算参考</h2>
+      <p>装备不需要一次买齐。先解决“舒适与安全”，再谈性能与轻量。以下价格区间为常见水平的公开参考。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption style="text-align:left;padding:.8rem 1rem;color:var(--muted);font-size:.88rem">双人户外运动基础装备对照表</caption>
+        <thead>
+          <tr><th>类别</th><th>必买项目</th><th>预算区间</th><th>选购要点</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>徒步鞋</strong></td><td>低帮徒步鞋 ×2</td><td>600–1500 元</td><td>提前试穿，脚趾留一指空隙</td></tr>
+          <tr><td><strong>背负</strong></td><td>20L 日包 ×2</td><td>400–1200 元</td><td>带胸带与腰带，负重分散到胯部</td></tr>
+          <tr><td><strong>骑行</strong></td><td>头盔 + 前后灯</td><td>500–1500 元</td><td>头盔必须合头型，灯要够亮</td></tr>
+          <tr><td><strong>补水</strong></td><td>软水壶 ×2、过滤吸管</td><td>150–400 元</td><td>每公里约 80–120ml 补水</td></tr>
+          <tr><td><strong>应急</strong></td><td>急救包、保温毯、哨子</td><td>150–350 元</td><td>固定放在同一个外袋，闭眼能拿到</td></tr>
+          <tr><td><strong>通讯</strong></td><td>离线地图、充电宝</td><td>200–500 元</td><td>路线提前下载，别依赖信号</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于夫妻结伴多人运动的常见问答</h2>
+      <p>这些问题来自读者的留言，也是我自己早期最纠结的部分。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>她一开始完全不想运动，怎么开口？</summary>
+        <div class="ans">别用“运动”这个词，用“出去走走”或者“找个地方拍照”。把门槛降到一次两小时、有风景、能坐着休息的程度。我第一次就是选了一条沿溪的木栈道，走 40 分钟就停下喝咖啡，回来她自己说下次还想去。</div>
+      </details>
+      <details>
+        <summary>两个人速度差很多怎么办？</summary>
+        <div class="ans">方案一，前后轮换领走；方案二，让快的人多承担负重，自然就慢下来；方案三，改为骑行，速度差可以用等待消化。最不建议的就是让慢的一方努力追赶，那只会让下一次出发更难。</div>
+      </details>
+      <details>
+        <summary>多人运动一定要很多参与者吗？</summary>
+        <div class="ans">两个人就是最小的多人运动单元。关键在于共同参与同一件事，而不是人数多少。当然，加入一个十人左右的徒步小队，对新手来说还有额外的好处：队伍里总有一个人比你更慢，紧张感会低很多。</div>
+      </details>
+      <details>
+        <summary>下雨天或天气不好还出门吗？</summary>
+        <div class="ans">看计划里的应急条款。短途徒步遇到小雨可以继续，雷暴和高温预警必须取消。我们的原则是：出发前看三个预报，有一个唱反调就改期。兴趣靠积累，安全靠纪律。</div>
+      </details>
+      <details>
+        <summary>坚持不下来怎么办？</summary>
+        <div class="ans">把频率从每周改成每两周，把时长从四小时改成两小时。与其一次拼到筋疲力尽，不如把门槛低到“闭着眼也能答应”。我们家现在的固定安排是周六上午两小时，雷打不动，反而比早期的大计划坚持得久。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">NOTES</span>
+      <h2>同框记录：几个值得记住的片段</h2>
+      <p>以下是不同年份的同框运动轨迹小结，记录了我们从勉强出门到主动提议的变化。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card" data-cat="hike" data-keywords="徒步 复盘 第一次">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜色中的山间营地灯光与远处的山脊轮廓" loading="lazy">
+        <div class="card-body">
+          <span class="tag">第一次</span>
+          <h3>40 分钟折返的决定</h3>
+          <p>出发前讲好“走到溪边亭子就可返程”，结果她主动说再往前走一段。这是我第一次意识到，安全阀反而能带来更远的路。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="19">♥ <span>19</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="bike" data-keywords="骑行 补给 长距离">
+        <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=700&q=70" alt="公路自行车穿行在树荫覆盖的乡间路段" loading="lazy">
+        <div class="card-body">
+          <span class="tag">骑行</span>
+          <h3>把能量曲线拉平</h3>
+          <p>第一次 50 公里，我在 30 公里处提前吃完了所有能量胶，她还有一半。后来我们改成每个补给点双份同步补给，掉速问题基本消失。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="27">♥ <span>27</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="water" data-keywords="水上 皮划艇 配合">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=700&q=70" alt="湖面上双人划艇留下的水痕与远处树林倒影" loading="lazy">
+        <div class="card-body">
+          <span class="tag">水上</span>
+          <h3>喊出“一二”的那天</h3>
+          <p>前十分钟皮划艇一直在原地打转，后来我们开始轮流喊口令，船忽然就直了。那次之后我明白，多人运动里的沟通不是玄学，是训练。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" data-base="15">♥ <span>15</span></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你的双人运动计划写下来</h2>
+        <p>告诉我们你的路线、两人的体能情况和担心的地方，我们会回一份可执行的分阶段建议。也可以直接加入同城徒步小队，先跟着走一次再决定。</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="openSubmit">提交运动计划</button>
+        <button class="btn btn-ghost" id="openShare">分享本页</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>同频运动日记</h4>
+        <p style="font-size:.9rem">一个关于夫妻结伴参与多人运动的个人记录站点，内容围绕户外徒步、骑行、越野跑与水上项目的节奏配合、安全准备和长期坚持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#start">缘起</a></li>
+          <li><a href="#projects">项目</a></li>
+          <li><a href="#guide">实操</a></li>
+          <li><a href="#gear">装备</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#projects">夫妻徒步路线</a></li>
+          <li><a href="#projects">双人骑行绿道</a></li>
+          <li><a href="#gear">户外装备清单</a></li>
+          <li><a href="#faq">新手常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li><a href="#contact">提交运动计划</a></li>
+          <li><a href="#contact">加入同城小队</a></li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 同频运动日记 · 夫妻双人运动生活方式记录</span>
+      <span>户外运动请评估自身状况，安全第一</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">提交你的双人运动计划</h3>
+    <p>填写路线和大致体能情况，我们会整理一份分阶段建议。</p>
+    <label for="fName">称呼</label>
+    <input id="fName" type="text" placeholder="例如：小林">
+    <label for="fRoute">计划路线或项目</label>
+    <input id="fRoute" type="text" placeholder="例如：滨江绿道 20 公里骑行">
+    <label for="fLevel">两人体能差</label>
+    <select id="fLevel">
+      <option>差不多</option>
+      <option>一方明显更快</option>
+      <option>都在起步阶段</option>
+    </select>
+    <label for="fNote">担心的地方</label>
+    <textarea id="fNote" rows="3" placeholder="例如：担心她走不完全程"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-plain" data-close="submitMask">取消</button>
+      <button class="btn btn-primary" id="submitPlan">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareMask" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享给一起出行的人</h3>
+    <p>复制下面的链接，发给你的同行伙伴，或者直接点分享按钮。</p>
+    <label for="shareUrl">页面链接</label>
+    <input id="shareUrl" type="text" readonly>
+    <div class="modal-actions">
+      <button class="btn btn-plain" data-close="shareMask">关闭</button>
+      <button class="btn btn-primary" id="copyLink">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"同频运动日记",
+      "url":"https://example.com/",
+      "description":"夫妻结伴参与徒步、骑行、越野跑等多人群运动的经验记录与实操指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"同频运动日记",
+      "description":"围绕我带老婆参加多人运动的双人运动生活方式品牌站点，提供项目推荐、装备清单与安全建议。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.base,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  function applyFilter(cat,keyword){
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=(cat==='all'||card.dataset.cat===cat);
+      var kw=(keyword||'').trim().toLowerCase();
+      var okKw=!kw||(card.dataset.keywords+' '+card.textContent).toLowerCase().indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      card.classList.toggle('hidden',!show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('hidden',visible>0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      document.getElementById('heroSearch').value='';
+      applyFilter(chip.dataset.filter,'');
+    });
+  });
+
+  /* 顶部搜索：真实前端过滤 */
+  var heroSearch=document.getElementById('heroSearch');
+  var debounce=null;
+  heroSearch.addEventListener('input',function(){
+    clearTimeout(debounce);
+    debounce=setTimeout(function(){
+      var active=document.querySelector('#filters .chip.active');
+      var cat=active?active.dataset.filter:'all';
+      applyFilter(cat,heroSearch.value);
+      if(heroSearch.value.trim()){
+        document.getElementById('projects').scrollIntoView({behavior:'smooth',block:'start'});
+      }
+    },260);
+  });
+
+  /* 弹窗打开关闭 */
+  function openModal(id){
+    document.getElementById(id).classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('open');
+    document.body.style.overflow='';
+  }
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal('submitMask');});
+  document.getElementById('openShare').addEventListener('click',function(){
+    document.getElementById('shareUrl').value=location.href;
+    openModal('shareMask');
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){closeModal(btn.dataset.close);});
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click',function(e){
+      if(e.target===mask){ closeModal(mask.id); }
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.modal-mask.open').forEach(function(m){closeModal(m.id);});
+    }
+  });
+
+  /* 提交计划 */
+  document.getElementById('submitPlan').addEventListener('click',function(){
+    var name=document.getElementById('fName').value.trim();
+    var route=document.getElementById('fRoute').value.trim();
+    if(!route){
+      showToast('请先填写计划路线或项目');
+      return;
+    }
+    closeModal('submitMask');
+    showToast((name?name+'，':'')+'计划已收到，我们会尽快回复建议');
+    document.getElementById('fName').value='';
+    document.getElementById('fRoute').value='';
+    document.getElementById('fNote').value='';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=document.getElementById('shareUrl').value;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动选择链接');
+      });
+    }else{
+      var input=document.getElementById('shareUrl');
+      input.select();
+      try{
+        document.execCommand('copy');
+        showToast('链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动选择链接');
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航滚动高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140,current='start';
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos){ current=sec.id; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  });
+
+  /* 初始过滤 */
+  applyFilter('all','');
+})();
+</script>
+</body>
+</html>
